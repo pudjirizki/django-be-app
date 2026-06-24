@@ -1,0 +1,37 @@
+# Virtual Environment
+venv/
+env/
+.env/
+.python-version
+pipenv/
+Pipfile.lock
+
+# Database
+*.sqlite3
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# VS Code
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Migrations (opsional, kalau mau exclude)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Django
+*.secret
+local_settings.py
